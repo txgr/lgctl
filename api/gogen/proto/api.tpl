@@ -43,7 +43,6 @@ type (
     prefix: {{.routePrefix}}{{end}}
 )
 
-
 service {{.apiServiceName}} {
     // Create {{.modelEnglishName}} information | 创建{{.modelChineseName}}信息
     @handler create{{.modelName}}

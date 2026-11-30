@@ -9,22 +9,22 @@ import (
 const DefaultFormat = "go_zero"
 
 // DefaultGoZeroVersion defines the default version of go zero for migrate
-const DefaultGoZeroVersion = "v1.10.2"
+const DefaultGoZeroVersion = "v1.10.5"
 
 // OldGoZeroVersion defines the old version of go zero for update
-var OldGoZeroVersion = []string{"v1.7.1", "v1.7.2", "v1.7.3", "v1.7.4", "v1.7.5", "v1.7.6", "v1.8.0", "v1.8.1", "v1.8.2", "v1.8.3", "v1.8.4", "v1.8.5", "v1.9.0", "v1.9.1", "v1.9.2", "v1.9.3", "v1.9.4", "v1.10.0", "v1.10.1"}
+var OldGoZeroVersion = []string{"v1.7.1", "v1.7.2", "v1.7.3", "v1.7.4", "v1.7.5", "v1.7.6", "v1.8.0", "v1.8.1", "v1.8.2", "v1.8.3", "v1.8.4", "v1.8.5", "v1.9.0", "v1.9.1", "v1.9.2", "v1.9.3", "v1.9.4", "v1.10.0", "v1.10.1", "v1.10.3"}
 
 // DefaultToolVersion defines the default version of simple admin tools for migrate
-const DefaultToolVersion = "v1.10.3"
+const DefaultToolVersion = "v1.11.1"
 
 // lgctlVersion is lgctl version
-const LgctlVersion = "v1.0.9"
+const LgctlVersion = "v1.15.1"
 
 // CoreVersion is the core service version.
-const CoreVersion = "v1.8.6"
+const CoreVersion = "v1.9.1"
 
 // CommonVersion is the common lib version.
-const CommonVersion = "v1.8.6"
+const CommonVersion = "v1.9.1"
 
 // LangEnvKey is the environment variable name to control the tools help info language
 const LangEnvKey = "SIMPLE_LANG"

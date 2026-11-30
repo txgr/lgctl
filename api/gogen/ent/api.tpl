@@ -10,6 +10,7 @@ type (
     {{.modelName}}ListResp {
         BaseDataInfo
 
+
         // The {{.modelEnglishName}} list data | {{.modelChineseName}}信息列表数据
         Data {{.modelName}}ListInfo `json:"data"`
     }
@@ -42,7 +43,6 @@ type (
     middleware: Authority{{if .hasRoutePrefix}}
     prefix: {{.routePrefix}}{{end}}
 )
-
 
 service {{.apiServiceName}} {
     // Create {{.modelEnglishName}} information | 创建{{.modelChineseName}}信息
